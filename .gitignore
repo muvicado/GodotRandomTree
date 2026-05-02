@@ -1,0 +1,55 @@
+# =========================
+# Godot 4+ .gitignore
+# =========================
+
+# Godot import system
+.import/
+*.import
+
+# Exported builds
+export/
+export_presets.cfg
+
+# Godot editor cache and temp files
+.godot/
+
+# Mono / C# (if you ever enable it)
+.mono/
+data_*/
+*.csproj
+*.sln
+*.user
+*.userprefs
+
+# GDNative / GDExtension build outputs
+bin/
+obj/
+*.so
+*.dll
+*.dylib
+
+# Logs
+*.log
+
+# OS-generated files
+.DS_Store
+Thumbs.db
+
+# IDEs / Editors
+.vscode/
+.idea/
+
+# macOS/Linux temp files
+*~
+*.swp
+
+# =========================
+# Optional (uncomment if needed)
+# =========================
+
+# Screenshots / recordings (if you generate lots)
+# *.png
+# *.jpg
+
+# Local test exports
+# builds/

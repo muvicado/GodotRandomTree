@@ -2,6 +2,8 @@
 
 A small Godot project for generating and rendering random-looking free trees in a clean pastel, GraphViz-like visual style.
 
+<img width="875" height="618" alt="image" src="https://github.com/user-attachments/assets/64c6ce8e-6579-4658-893c-3c67082c1175" />
+
 ## Features
 
 - GUI controls for:

@@ -170,11 +170,11 @@ func _choose_root(adjacency: Array[Array]) -> int:
 	# Pick a high-degree vertex near the structural center.
 	var best := 0
 	var best_score := -999999.0
-	#for i in range(order):
-		#var score: float := float(adjacency[i].size()) * 10.0 - abs(float(i) - float(order) * 0.42) * 0.08
-		#if score > best_score:
-			#best_score = score
-			#best = i
+	for i in range(order):
+		var score: float = float(adjacency[i].size()) * 10.0 - abs(float(i) - float(order) * 0.42) * 0.08
+		if score > best_score:
+			best_score = score
+			best = i
 	return best
 
 func _assign_tree_xy(v: int, children: Dictionary, raw: Dictionary, x_counter: Array, depth: int) -> void:
@@ -224,6 +224,6 @@ func _draw_soft_background() -> void:
 func _draw_centered_label(text: String, p: Vector2, radius: float) -> void:
 	var font := get_theme_default_font()
 	var font_size := int(radius * 1.05)
-	var text_size := font.get_string_size(text, HORIZONTAL_ALIGNMENT_LEFT, -1, font_size)
-	var pos := p - text_size * 0.5 + Vector2(0, font_size * 0.34)
-	draw_string(font, pos, text, HORIZONTAL_ALIGNMENT_LEFT, -1, font_size, Color("#111827"))
+	var text_size := font.get_string_size(text, HORIZONTAL_ALIGNMENT_CENTER, -1, font_size)
+	var pos := p - text_size * 0.5 + Vector2(0, font_size * 1.0)
+	draw_string(font, pos, text, HORIZONTAL_ALIGNMENT_CENTER, -1, font_size, Color("#111827"))
